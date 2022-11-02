@@ -9,11 +9,20 @@ or the `localhost` if you are accessing from the server where the docker contain
 ## Execution Steps
 
 ### 1. Authenticate
-The first endpoint to Use is the `/user/auth`. You can set your `Username` & `Password` to authenticate and receive a `jwt token` that will be used on the headers of all the other endpoints.
+The first endpoint to Use is the `/user/auth`. On this endpoint you can set your `username` & `password` to authenticate and receive a `jwt token` that will be used on the headers of all the other endpoints.
 
 The username and password are the same that you use on the website `https://onenet-ngsi-ld.eurodyn.com`.
+
+<img width="471" alt="login" src="https://user-images.githubusercontent.com/47740658/199502404-a77daaaa-4494-4c2b-8db8-6270b5af90da.png">
 
 ### 2. Consume Data
-The first endpoint to Use is the `/user/auth`. You can set your `Username` & `Password` to authenticate and receive a `jwt token` that will be used on the headers of all the other endpoints.
 
-The username and password are the same that you use on the website `https://onenet-ngsi-ld.eurodyn.com`.
+#### 2.1 Get List of the data registries that you can Consume
+Using the `/consume-data/page/{page}` endpoint you can get a list of the registries of the available data to be consumed by the user that was authenticated.
+
+It is an endpoint similar to the Consume Data functionality on the Ui. 
+
+![consume_data](https://user-images.githubusercontent.com/47740658/199504224-9ef816f6-9761-416c-b55e-1b9031a6bc71.png)
+
+#### 2.2 Get the file by a registry id
+Using the `/consume-data/page/{page}` endpoint you can get the actual file data by a registry id that was on the 2.1 registrie's list.
