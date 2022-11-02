@@ -27,3 +27,13 @@ It is an endpoint similar to the Consume Data functionality on the Ui.
 #### 2.2 Get the file by a registry id
 
 Using the `/consume-data/by-id?id=12fcf321-3d5a-4922-8cf6-52f19dec4f27` endpoint you can get the actual file data by a registry id that was on the 2.1 registrie's list.
+
+### 3. Provide Data
+
+#### 3.1 Get List of the data registries that you have provided
+Using the `/provide-data/page/{page}` endpoint you can get a list of the registries of the available data that you have already provided.
+
+It is an endpoint similar to the Provide Data functionality on the Ui. 
+
+![provide_data](https://user-images.githubusercontent.com/47740658/199506829-ff8bfd14-573b-4349-a4a5-cf7ae1ca9823.png)
+
