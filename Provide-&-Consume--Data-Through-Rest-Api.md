@@ -35,7 +35,7 @@ Using the `/provide-data/page/{page}` endpoint you can get a list of the registr
 
 It is an endpoint similar to the Provide Data functionality on the Ui. 
 
-![provide_data](https://user-images.githubusercontent.com/47740658/199506829-ff8bfd14-573b-4349-a4a5-cf7ae1ca9823.png)
+![provide_data_2](https://user-images.githubusercontent.com/47740658/199513866-b544db80-4a21-41b4-9645-28db3edc03d0.png)
 
 #### 3.2 Provide a File to Other Users
 
