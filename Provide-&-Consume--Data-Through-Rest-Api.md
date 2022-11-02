@@ -53,4 +53,13 @@ The Json body of that endpoint is as follows
 }
 ```
 
-The `data offering id` is the field that defines who is going to receive this file
+The `data_offering_id` is the field that defines who is going to receive this file. It must be an id of your Offered Services. The users that are registered to that Offered Service id are going to receive this file.
+
+
+### 4. Your Offered Services
+
+Using the `offered-services/page/{page}` endpoint you can get a list of the registries of your Offered Services.
+
+It is an endpoint similar to the `My Offered Services` functionality on the Ui. 
+
+![offered_services](https://user-images.githubusercontent.com/47740658/199510257-180bfed8-36ee-4b8e-aca9-204590381636.png)
