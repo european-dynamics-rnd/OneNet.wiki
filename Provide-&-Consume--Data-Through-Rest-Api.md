@@ -24,7 +24,7 @@ It is an endpoint similar to the Consume Data functionality on the Ui.
 
 ![consume_data](https://user-images.githubusercontent.com/47740658/199504224-9ef816f6-9761-416c-b55e-1b9031a6bc71.png)
 
-#### 2.2 Get the file by a registry id
+#### 2.2 Download the file by a registry id
 
 Using the `/consume-data/by-id?id=<<id>>` endpoint you can get the actual file data by a registry id that was on the 2.1 registrie's list.
 
