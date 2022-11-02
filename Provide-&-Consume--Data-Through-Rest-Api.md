@@ -6,7 +6,7 @@ or the `localhost` if you are accessing from the server where the docker contain
 
 <img width="1136" alt="swagger" src="https://user-images.githubusercontent.com/47740658/199482719-bd869a19-2d14-4694-ba5c-8c887e9766bc.png">
 
-## Execution Steps
+# Execution Steps
 
 ### 1. Authenticate
 The first endpoint to Use is the `/user/auth`. On this endpoint you can set your `username` & `password` to authenticate and receive a `jwt token` that will be used on the headers of all the other endpoints.
@@ -25,4 +25,5 @@ It is an endpoint similar to the Consume Data functionality on the Ui.
 ![consume_data](https://user-images.githubusercontent.com/47740658/199504224-9ef816f6-9761-416c-b55e-1b9031a6bc71.png)
 
 #### 2.2 Get the file by a registry id
-Using the `/consume-data/page/{page}` endpoint you can get the actual file data by a registry id that was on the 2.1 registrie's list.
+
+Using the `/consume-data/by-id?id=12fcf321-3d5a-4922-8cf6-52f19dec4f27` endpoint you can get the actual file data by a registry id that was on the 2.1 registrie's list.
