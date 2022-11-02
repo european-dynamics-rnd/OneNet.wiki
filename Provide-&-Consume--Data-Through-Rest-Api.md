@@ -37,9 +37,20 @@ It is an endpoint similar to the Provide Data functionality on the Ui.
 
 ![provide_data](https://user-images.githubusercontent.com/47740658/199506829-ff8bfd14-573b-4349-a4a5-cf7ae1ca9823.png)
 
-#### 3.2 Provide a File to others
+#### 3.2 Provide a File to Other Users
 
 Using the `POST` `/provide-data/` endpoint you can upload a file and proivde it to other users.
-The Json point of that endpoint is as follows
+The Json body of that endpoint is as follows
 
 ```
+{
+    "code": "registry entry code"
+    "title": "registry entry title",
+    "description": "registry entry description",
+    "filename": "ex. weather_data.xml",
+    "file": " file data in base 64 format",
+    "data_offering_id": "eada8855-cc36-4b2e-acf2-e5200a6069ae",
+}
+```
+
+The `data offering id` is the field that defines who is going to receive this file
