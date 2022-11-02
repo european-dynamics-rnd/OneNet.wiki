@@ -62,4 +62,4 @@ Using the `offered-services/page/{page}` endpoint you can get a list of the regi
 
 It is an endpoint similar to the `My Offered Services` functionality on the Ui. 
 
-![offered_services](https://user-images.githubusercontent.com/47740658/199510257-180bfed8-36ee-4b8e-aca9-204590381636.png)
+![offered_services_2](https://user-images.githubusercontent.com/47740658/199510852-2be0edd8-fdf9-4308-baac-4f77ad95ee06.png)
