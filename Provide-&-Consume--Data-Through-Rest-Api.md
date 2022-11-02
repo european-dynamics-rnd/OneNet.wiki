@@ -26,7 +26,7 @@ It is an endpoint similar to the Consume Data functionality on the Ui.
 
 #### 2.2 Get the file by a registry id
 
-Using the `/consume-data/by-id?id=12fcf321-3d5a-4922-8cf6-52f19dec4f27` endpoint you can get the actual file data by a registry id that was on the 2.1 registrie's list.
+Using the `/consume-data/by-id?id=<<id>>` endpoint you can get the actual file data by a registry id that was on the 2.1 registrie's list.
 
 ### 3. Provide Data
 
@@ -37,3 +37,9 @@ It is an endpoint similar to the Provide Data functionality on the Ui.
 
 ![provide_data](https://user-images.githubusercontent.com/47740658/199506829-ff8bfd14-573b-4349-a4a5-cf7ae1ca9823.png)
 
+#### 3.2 Provide a File to others
+
+Using the `POST` `/provide-data/` endpoint you can upload a file and proivde it to other users.
+The Json point of that endpoint is as follows
+
+```
