@@ -9,7 +9,7 @@ or the `localhost` if you are accessing from the server where the docker contain
 # Execution Steps
 
 ### 1. Authenticate
-The first endpoint to Use is the `/user/auth`. On this endpoint you can set your `username` & `password` to authenticate and receive a `jwt token` that will be used on the headers of all the other endpoints.
+The first endpoint to Use is the `POST` `/user/auth`. On this endpoint you can set your `username` & `password` to authenticate and receive a `jwt token` that will be used on the headers of all the other endpoints.
 
 The username and password are the same that you use on the website `https://onenet-ngsi-ld.eurodyn.com`.
 
@@ -18,7 +18,7 @@ The username and password are the same that you use on the website `https://onen
 ### 2. Consume Data
 
 #### 2.1 Get List of the data registries that you can Consume
-Using the `/consume-data/page/{page}` endpoint you can get a list of the registries of the available data to be consumed by the user that was authenticated.
+Using the `GET` `/consume-data/page/{page}` endpoint you can get a list of the registries of the available data to be consumed by the user that was authenticated.
 
 It is an endpoint similar to the Consume Data functionality on the Ui. 
 
@@ -26,12 +26,12 @@ It is an endpoint similar to the Consume Data functionality on the Ui.
 
 #### 2.2 Download the file by a registry id
 
-Using the `/consume-data/by-id?id=<<id>>` endpoint you can get the actual file data by a registry id that was on the 2.1 registrie's list.
+Using the `GET` `/consume-data/by-id?id=<<id>>` endpoint you can get the actual file data by a registry id that was on the 2.1 registrie's list.
 
 ### 3. Provide Data
 
 #### 3.1 Get List of the data registries that you have provided
-Using the `/provide-data/page/{page}` endpoint you can get a list of the registries of the available data that you have already provided.
+Using the `GET` `/provide-data/page/{page}` endpoint you can get a list of the registries of the available data that you have already provided.
 
 It is an endpoint similar to the Provide Data functionality on the Ui. 
 
@@ -53,6 +53,8 @@ The Json body of that endpoint is as follows
 }
 ```
 
+On the `file` field you must write the actual file to be provided. It must be a base64 string containing the contents of the file.
+ 
 The `data_offering_id` is the field that defines who is going to receive this file. It must be an id of your Offered Services. The users that are registered to that Offered Service id are going to receive this file.
 
 
