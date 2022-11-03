@@ -60,7 +60,7 @@ The `data_offering_id` is the field that defines who is going to receive this fi
 
 ### 4. Your Offered Services
 
-Using the `offered-services/page/{page}` endpoint you can get a list of the registries of your Offered Services.
+Using the `GET` `offered-services/page/{page}` endpoint you can get a list of the registries of your Offered Services.
 
 It is an endpoint similar to the `My Offered Services` functionality on the Ui. 
 
