@@ -4,6 +4,6 @@ locate the folder where onenet docker-compose.yml file is and type ```docker-com
 2. replace all the files with the new ones
 
 3. Run commands 
-```docker pull eurodynrnd/onenet-local-api:latest``` &
-```docker pull eurodynrnd/onenet-ui:latest``` &
+```docker pull eurodynrnd/onenet-local-api:latest``` <br>
+```docker pull eurodynrnd/onenet-ui:latest``` <br>
 ```docker-compose up --build -d```
