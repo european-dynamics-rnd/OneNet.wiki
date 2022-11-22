@@ -29,16 +29,16 @@ On every client computer that you run Onenet you must also upgrade the Onenet Lo
 
 1. Login to the Ui Application From https://onenet-ngsi-ld.eurodyn.com using the username & password that you received from the onenet administrator.
 
-![](image3.png)
+![](https://raw.githubusercontent.com/european-dynamics-rnd/OneNet/main/image3.png)
 
 2. Download the Onenet Local Application installer from the "Useful documents" menu 
 
-![](usefuldocuments.jpg)
+![](https://raw.githubusercontent.com/european-dynamics-rnd/OneNet/main/usefuldocuments.jpg)
 
 3. Double click & run the Application
 
-![](onenetexe.jpg)
+![](https://raw.githubusercontent.com/european-dynamics-rnd/OneNet/main/onenetexe.jpg)
 
 3. After running the web browser should popup and show the page below indicating that the application is running.
 
-![](onenet2.jpg)
+![](https://raw.githubusercontent.com/european-dynamics-rnd/OneNet/main/onenet2.jpg)
