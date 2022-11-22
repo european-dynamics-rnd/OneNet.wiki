@@ -16,6 +16,8 @@ and replace all the docker files with of your installation to the new ones that 
 
 ### 3. Restart the Server
 Run the bellow commands to restart the server<br>
-```docker pull eurodynrnd/onenet-local-api:latest``` <br>
-```docker pull eurodynrnd/onenet-ui:latest``` <br>
-```docker-compose up --build -d```
+```
+docker pull eurodynrnd/onenet-local-api:latest
+docker pull eurodynrnd/onenet-ui:latest
+docker-compose up --build -d
+```
