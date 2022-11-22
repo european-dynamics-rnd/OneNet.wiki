@@ -41,4 +41,4 @@ On every client computer that you run Onenet you must also upgrade the Onenet Lo
 
 4. After running the web browser should popup and show the page below indicating that the application is running.
 
-![](https://raw.githubusercontent.com/european-dynamics-rnd/OneNet/main/onenet2.jpg)
+![onenet2](https://user-images.githubusercontent.com/69294371/203289055-6a667604-bb97-497e-a580-6e3587fbe534.png)
