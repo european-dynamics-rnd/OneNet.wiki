@@ -1,5 +1,5 @@
+## **OneNet Upgrade Guide on Users Premisses Server**
 
-# **OneNet Upgrade Guide on Users Premisses Server**
 ### 1. Stop your Onenet server
 
 Goto to your Onenet installation on your local premises,
@@ -21,3 +21,24 @@ docker pull eurodynrnd/onenet-local-api:latest
 docker pull eurodynrnd/onenet-ui:latest
 docker-compose up --build -d
 ```
+
+## **OneNet Local Application Upgrade Guide**
+
+
+On every client computer that you run Onenet you must also upgrade the Onenet Local Application by following the below steps:
+
+1. Login to the Ui Application From https://onenet-ngsi-ld.eurodyn.com using the username & password that you received from the onenet administrator.
+
+![](image3.png)
+
+2. Download the Onenet Local Application installer from the "Useful documents" menu 
+
+![](usefuldocuments.jpg)
+
+3. Double click & run the Application
+
+![](onenetexe.jpg)
+
+3. After running the web browser should popup and show the page below indicating that the application is running.
+
+![](onenet2.jpg)
