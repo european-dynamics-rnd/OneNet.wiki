@@ -39,6 +39,6 @@ On every client computer that you run Onenet you must also upgrade the Onenet Lo
 
 ![](https://raw.githubusercontent.com/european-dynamics-rnd/OneNet/main/onenetexe.jpg)
 
-3. After running the web browser should popup and show the page below indicating that the application is running.
+4. After running the web browser should popup and show the page below indicating that the application is running.
 
 ![](https://raw.githubusercontent.com/european-dynamics-rnd/OneNet/main/onenet2.jpg)
