@@ -1,5 +1,5 @@
-Bellow are the steps to upgrade to the Last Version of Onenet
 
+# **OneNet Upgrade Guide on Users Premisses Server**
 ### 1. Stop your Onenet server
 
 Goto to your Onenet installation on your local premises,
