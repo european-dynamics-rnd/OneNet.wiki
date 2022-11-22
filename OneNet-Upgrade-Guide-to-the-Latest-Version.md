@@ -31,7 +31,7 @@ On every client computer that you run Onenet you must also upgrade the Onenet Lo
 
 ![](https://raw.githubusercontent.com/european-dynamics-rnd/OneNet/main/image3.png)
 
-2. Download the Onenet Local Application installer from the "Useful documents" menu 
+2. Download the Onenet Local Application installer from the "Useful documents" menu (*_Note new version available_*: Please assure that you have downloaded the newest version from the link)
 
 ![](https://raw.githubusercontent.com/european-dynamics-rnd/OneNet/main/usefuldocuments.jpg)
 
