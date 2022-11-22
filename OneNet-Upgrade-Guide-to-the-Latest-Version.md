@@ -2,7 +2,7 @@
 
 ### 1. Stop your Onenet server
 
-Goto to your Onenet installation on your local premises,
+Go to to your Onenet installation on your local premises,
 locate the folder where onenet docker-compose.yml file is and type the command ```docker-compose down``` to stop your server.
 
 ### 2. Download and replace the files
